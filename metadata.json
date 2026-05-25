@@ -1,0 +1,6 @@
+{
+  "name": "Eid Gift for Miss Susan",
+  "description": "An interactive, personalized Eid gift envelope website created for science teacher Miss Susan, with beautiful animations, sound synthesis, physics-like particles, and an engaging quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
